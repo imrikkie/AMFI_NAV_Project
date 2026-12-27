@@ -94,7 +94,7 @@ def download_chunk(start_date, end_date):
             )
 
             # Save only after successful validation.
-            filepath.write_text(text, encoding="utf-8")
+            filepath.write_bytes(response.content)
 
             print(
                 f"SUCCESS: {filename} | "
